@@ -1,5 +1,3 @@
-## PET_Siemens_send2wad
-
 Tool to be used in conjunction with the [PT_BiographParser](https://github.com/MedPhysQC/PT_BiographParser) factory module.
 
 Installation on the PET-CT acquisition pc should be performed as administrator:
